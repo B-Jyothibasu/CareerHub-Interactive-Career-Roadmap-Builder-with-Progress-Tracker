@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🚀 Career Hub</h1>
+            <p>Explore Career Paths, Track Progress, and Complete Learning Roadmaps </p>
+        </header>
+
+        <!-- Overall Progress -->
+        <section class="overall-progress">
+
+            <h2>Overall Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="overallProgressBar"></div>
+            </div>
+
+            <p id="overallProgressText"> 0% Completed </p>
+
+        </section>
+
+        <!-- Categories -->
+        <section>
+
+            <h2 class="section-title">Choose Category</h2>
+
+            <div class="category-container">
+
+                <div class="category-card" onclick="showCategory('software')">
+
+                    <img src="images/software.jpg"alt="Software Development">
+
+                    <div class="card-content">
+
+                        <h3>💻 Software Development </h3>
+
+                        <p>
+                            Python, Java, MERN,
+                            Frontend & Backend
+                        </p>
+
+                    </div>
+
+                </div>
+                
+
+                <div class="category-card"
+                    onclick="showCategory('cloud')">
+
+    <img src="images/cloud.jpg"
+         alt="Cloud & DevOps">
+
+    <div class="card-content">
+
+        <h3>
+            ☁️ Cloud & DevOps
+        </h3>
+
+        <p>
+            AWS, Azure, GCP,
+            DevOps & Kubernetes
+        </p>
+
+    </div>
+
+</div>
+
+<div class="category-card"
+     onclick="showCategory('cybersecurity')">
+
+    <img src="images/cybersecurity.jpg"
+         alt="Cybersecurity">
+
+    <div class="card-content">
+
+        <h3>
+            🔐 Cybersecurity
+        </h3>
+
+        <p>
+            Cybersecurity Analyst,
+            Ethical Hacking
+        </p>
+
+    </div>
+
+</div>
+
+<div class="category-card"
+     onclick="showCategory('networking')">
+
+    <img src="images/networking.jpg"
+         alt="Networking">
+
+    <div class="card-content">
+
+        <h3>
+            🌐 Networking
+        </h3>
+
+        <p>
+            Network Engineer,
+            Cloud Network & Sys Admin
+        </p>
+
+    </div>
+
+</div>
+<div class="category-card"
+     onclick="showCategory('testing')">
+
+    <img src="images/testing.jpg"
+         alt="Automation & Testing">
+
+    <div class="card-content">
+
+        <h3>
+            🤖 Automation & Testing
+        </h3>
+
+        <p>
+            QA Engineer,
+            Selenium & Automation
+        </p>
+
+    </div>
+
+</div>
+<div class="category-card"
+     onclick="showCategory('design')">
+
+    <img src="images/design.jpg"
+         alt="Design & Product">
+
+    <div class="card-content">
+
+        <h3>
+            🎨 Design & Product
+        </h3>
+
+        <p>
+            UI/UX Designer,
+            Product Designer & Manager
+        </p>
+
+    </div>
+
+</div>
+                <div class="category-card"
+                     onclick="showCategory('data')">
+
+                    <img src="images/data.jpg"
+                         alt="Data & AI">
+
+                    <div class="card-content">
+
+                        <h3>
+                            📊 Data Science & AI
+                        </h3>
+
+                        <p>
+                            Data Analyst, AI,
+                            Machine Learning
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="category-card"
+                     onclick="showCategory('mobile')">
+
+                    <img src="images/mobile.jpg"
+                         alt="Mobile Development">
+
+                    <div class="card-content">
+
+                        <h3>
+                            📱 Mobile Development
+                        </h3>
+
+                        <p>
+                            Android & Flutter
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Courses -->
+       <section id="coursesArea">
+
+    <h2 class="section-title">Courses</h2>
+
+    <div id="courseSection" class="course-container"></div>
+
+</section>
+
+        <!-- Roadmap -->
+        <section id="roadmapArea">
+
+    <div id="roadmapSection"></div>
+
+</section>
+
+        <!-- Completed Courses -->
+        <section class="completed-section">
+
+    <h2>🏆 Completed Courses</h2>
+
+    <ul id="completedCourses"></ul>
+
+</section>
+
+    </div>
+    <div class="copyright">
+    © 2026 B.Jyothibasu. All Rights Reserved.
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
